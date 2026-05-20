@@ -1,14 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\NITRO\\OneDrive\\Desktop\\Programs\\Dotnet\\ConstructorDemos\\",
+  "WorkspaceRootPath": "C:\\Dotnet\\ConstructorDemos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7E8DD5D3-2B16-4C25-BD62-4B74B3CCD0CC}|ConstructorDemos.csproj|c:\\users\\nitro\\onedrive\\desktop\\programs\\dotnet\\constructordemos\\defaultconst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7E8DD5D3-2B16-4C25-BD62-4B74B3CCD0CC}|ConstructorDemos.csproj|solutionrelative:defaultconst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7E8DD5D3-2B16-4C25-BD62-4B74B3CCD0CC}|ConstructorDemos.csproj|c:\\users\\nitro\\onedrive\\desktop\\programs\\dotnet\\constructordemos\\instanceconst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7E8DD5D3-2B16-4C25-BD62-4B74B3CCD0CC}|ConstructorDemos.csproj|solutionrelative:instanceconst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Dotnet\\ConstructorDemos\\DefaultConstructor\\DefaultConst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DefaultConstructor\\DefaultConst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "InstanceConst.cs",
-              "DocumentMoniker": "C:\\Users\\NITRO\\OneDrive\\Desktop\\Programs\\Dotnet\\ConstructorDemos\\InstanceConst.cs",
-              "RelativeDocumentMoniker": "InstanceConst.cs",
-              "ToolTip": "C:\\Users\\NITRO\\OneDrive\\Desktop\\Programs\\Dotnet\\ConstructorDemos\\InstanceConst.cs",
-              "RelativeToolTip": "InstanceConst.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T11:30:44.319Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "DefaultConst.cs",
-              "DocumentMoniker": "C:\\Users\\NITRO\\OneDrive\\Desktop\\Programs\\Dotnet\\ConstructorDemos\\DefaultConst.cs",
-              "RelativeDocumentMoniker": "DefaultConst.cs",
-              "ToolTip": "C:\\Users\\NITRO\\OneDrive\\Desktop\\Programs\\Dotnet\\ConstructorDemos\\DefaultConst.cs",
-              "RelativeToolTip": "DefaultConst.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAJAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Dotnet\\ConstructorDemos\\DefaultConstructor\\DefaultConst.cs",
+              "RelativeDocumentMoniker": "DefaultConstructor\\DefaultConst.cs",
+              "ToolTip": "C:\\Dotnet\\ConstructorDemos\\DefaultConstructor\\DefaultConst.cs",
+              "RelativeToolTip": "DefaultConstructor\\DefaultConst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T11:28:09.581Z",
+              "WhenOpened": "2026-05-20T12:13:56.609Z",
               "EditorCaption": ""
             }
           ]

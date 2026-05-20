@@ -1,0 +1,7 @@
+C:\Dotnet\ConstructorDemos\CopyConstructor\bin\Debug\CopyConstructor.exe.config
+C:\Dotnet\ConstructorDemos\CopyConstructor\bin\Debug\CopyConstructor.exe
+C:\Dotnet\ConstructorDemos\CopyConstructor\bin\Debug\CopyConstructor.pdb
+C:\Dotnet\ConstructorDemos\CopyConstructor\obj\Debug\CopyConstructor.csproj.AssemblyReference.cache
+C:\Dotnet\ConstructorDemos\CopyConstructor\obj\Debug\CopyConstructor.csproj.CoreCompileInputs.cache
+C:\Dotnet\ConstructorDemos\CopyConstructor\obj\Debug\CopyConstructor.exe
+C:\Dotnet\ConstructorDemos\CopyConstructor\obj\Debug\CopyConstructor.pdb

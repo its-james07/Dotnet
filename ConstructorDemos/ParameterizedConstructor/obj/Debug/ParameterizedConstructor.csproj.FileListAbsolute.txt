@@ -1,0 +1,7 @@
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\bin\Debug\ParameterizedConstructor.exe.config
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\bin\Debug\ParameterizedConstructor.exe
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\bin\Debug\ParameterizedConstructor.pdb
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\obj\Debug\ParameterizedConstructor.csproj.AssemblyReference.cache
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\obj\Debug\ParameterizedConstructor.csproj.CoreCompileInputs.cache
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\obj\Debug\ParameterizedConstructor.exe
+C:\Dotnet\ConstructorDemos\ParameterizedConstructor\obj\Debug\ParameterizedConstructor.pdb

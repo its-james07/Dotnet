@@ -1,7 +1,0 @@
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\bin\Debug\ConstructorDemos.exe.config
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\bin\Debug\ConstructorDemos.exe
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\bin\Debug\ConstructorDemos.pdb
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\obj\Debug\ConstructorDemos.csproj.AssemblyReference.cache
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\obj\Debug\ConstructorDemos.csproj.CoreCompileInputs.cache
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\obj\Debug\ConstructorDemos.exe
-C:\Users\NITRO\OneDrive\Desktop\Programs\Dotnet\ConstructorDemos\obj\Debug\ConstructorDemos.pdb

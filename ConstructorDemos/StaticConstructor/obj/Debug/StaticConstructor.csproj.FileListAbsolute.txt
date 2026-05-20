@@ -1,0 +1,7 @@
+C:\Dotnet\ConstructorDemos\StaticConstructor\bin\Debug\StaticConstructor.exe.config
+C:\Dotnet\ConstructorDemos\StaticConstructor\bin\Debug\StaticConstructor.exe
+C:\Dotnet\ConstructorDemos\StaticConstructor\bin\Debug\StaticConstructor.pdb
+C:\Dotnet\ConstructorDemos\StaticConstructor\obj\Debug\StaticConstructor.csproj.AssemblyReference.cache
+C:\Dotnet\ConstructorDemos\StaticConstructor\obj\Debug\StaticConstructor.csproj.CoreCompileInputs.cache
+C:\Dotnet\ConstructorDemos\StaticConstructor\obj\Debug\StaticConstructor.exe
+C:\Dotnet\ConstructorDemos\StaticConstructor\obj\Debug\StaticConstructor.pdb
